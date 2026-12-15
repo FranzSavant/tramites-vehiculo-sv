@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Frontier SV 2019 — de Santo Tomás a las placas</title>
-<meta name="description" content="Ruta exacta para nacionalizar y matricular la Nissan Frontier SV 2019, VIN 1N6DD0EV6KN794497, en El Salvador: gases, experticia y SERTRACEN.">
+<meta name="description" content="Ruta por etapas y checklist para nacionalizar y matricular la Nissan Frontier SV 2019, VIN 1N6DD0EV6KN794497, en El Salvador.">
 <style>
   :root{
     --bg:#f7f6f3; --ink:#16181d; --muted:#5b6070; --line:#e2dfd8;
@@ -15,41 +15,45 @@
   body{margin:0; background:var(--bg); color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     line-height:1.6; font-size:17px; -webkit-text-size-adjust:100%}
-  .wrap{max-width:760px; margin:0 auto; padding:32px 20px 72px}
+  .wrap{max-width:780px; margin:0 auto; padding:32px 20px 72px}
   header{border-bottom:1px solid var(--line); padding-bottom:22px; margin-bottom:26px}
   .kicker{font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); font-weight:700}
-  h1{font-size:clamp(1.7rem,4.4vw,2.35rem); line-height:1.15; margin:.35em 0 .3em; letter-spacing:-.02em}
+  h1{font-size:clamp(1.7rem,4.4vw,2.3rem); line-height:1.15; margin:.35em 0 .3em; letter-spacing:-.02em}
   .sub{color:var(--muted); margin:0; font-size:1.02rem}
   .meta{margin-top:14px; font-size:.83rem; color:var(--muted)}
-  h2{font-size:1.28rem; margin:2.3em 0 .6em; letter-spacing:-.01em; scroll-margin-top:20px}
+  h2{font-size:1.28rem; margin:2.3em 0 .5em; letter-spacing:-.01em; scroll-margin-top:20px}
   h2 .num{display:inline-flex; align-items:center; justify-content:center;
     width:1.55em; height:1.55em; margin-right:.5em; border-radius:50%;
     background:var(--accent); color:#fff; font-size:.72em; vertical-align:2px}
-  h3{font-size:1rem; margin:1.6em 0 .4em; color:var(--accent)}
-  p{margin:.7em 0}
+  h3{font-size:.82rem; text-transform:uppercase; letter-spacing:.1em; margin:1.5em 0 .35em; color:var(--accent)}
+  h3:first-child{margin-top:0}
+  p{margin:.65em 0}
   a{color:var(--accent); text-underline-offset:3px; word-break:break-word}
-  ul,ol{margin:.6em 0 .9em; padding-left:1.3em}
-  li{margin:.35em 0}
+  ul,ol{margin:.55em 0 .8em; padding-left:1.25em}
+  li{margin:.32em 0}
   .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px; margin:18px 0}
-  .note{background:var(--warn-soft); border:1px solid #f0dcbe; color:#5c3400; border-radius:var(--radius); padding:14px 18px; margin:20px 0; font-size:.94rem}
+  .note{background:var(--warn-soft); border:1px solid #f0dcbe; color:#5c3400; border-radius:10px; padding:12px 16px; margin:14px 0; font-size:.92rem}
   .note strong{color:var(--warn)}
-  .ok{background:var(--accent-soft); border:1px solid #cbe3d9; color:#0a4034; border-radius:var(--radius); padding:14px 18px; margin:20px 0; font-size:.94rem}
-  table{width:100%; border-collapse:collapse; margin:16px 0; font-size:.92rem; display:block; overflow-x:auto; white-space:nowrap}
+  .ok{background:var(--accent-soft); border:1px solid #cbe3d9; color:#0a4034; border-radius:10px; padding:12px 16px; margin:14px 0; font-size:.92rem}
+  table{width:100%; border-collapse:collapse; margin:14px 0; font-size:.92rem; display:block; overflow-x:auto; white-space:nowrap}
   thead th{text-align:left; font-size:.74rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border-bottom:1px solid var(--line); padding:8px 12px 8px 0}
   tbody td{padding:10px 12px 10px 0; border-bottom:1px solid var(--line); vertical-align:top}
   tbody tr:last-child td{border-bottom:none}
-  .steps{list-style:none; padding:0; margin:18px 0; counter-reset:s}
-  .steps>li{counter-increment:s; position:relative; padding:0 0 0 46px; margin:0 0 20px}
-  .steps>li::before{content:counter(s); position:absolute; left:0; top:1px; width:30px; height:30px; border-radius:50%;
-    background:var(--card); border:1.5px solid var(--accent); color:var(--accent);
-    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:.86rem}
-  .steps>li b{display:block; margin-bottom:2px}
-  .check{list-style:none; padding:0; margin:.8em 0}
-  .check li{padding-left:29px; position:relative; margin:.42em 0}
-  .check li::before{content:""; position:absolute; left:0; top:.42em; width:14px; height:14px; border:1.6px solid #9aa0ae; border-radius:4px}
+  .check{list-style:none; padding:0; margin:.5em 0}
+  .check li{padding-left:29px; position:relative; margin:.46em 0}
+  .check li::before{content:""; position:absolute; left:0; top:.4em; width:14px; height:14px; border:1.6px solid #8e95a3; border-radius:4px}
+  .steps{list-style:none; padding:0; margin:.5em 0; counter-reset:s}
+  .steps>li{counter-increment:s; position:relative; padding:0 0 0 34px; margin:0 0 10px}
+  .steps>li::before{content:counter(s); position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%;
+    background:var(--accent-soft); color:var(--accent); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:.78rem}
   .toc a{display:block; padding:5px 0; text-decoration:none; border-bottom:1px dotted var(--line); font-size:.92rem}
   .toc a:last-child{border-bottom:none}
-  .pill{display:inline-block; background:var(--accent-soft); color:var(--accent); font-size:.76rem; font-weight:700; padding:3px 9px; border-radius:99px; margin:0 6px 4px 0}
+  .stage{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:20px 0}
+  .stage .tag{display:inline-block; background:var(--accent); color:#fff; font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:4px 10px; border-radius:99px; margin-bottom:6px}
+  .stage h2{margin:.15em 0 .1em; font-size:1.22rem}
+  .stage .where{color:var(--muted); font-size:.9rem; margin:.1em 0 .9em}
+  .pill{display:inline-block; background:var(--accent-soft); color:var(--accent); font-size:.76rem; font-weight:700; padding:3px 9px; border-radius:99px; margin:0 6px 6px 0}
+  .paid{display:inline-block; background:#eef0f4; color:#36404f; font-size:.76rem; font-weight:700; padding:3px 9px; border-radius:99px; margin:0 6px 6px 0}
   .sheet{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; margin:20px 0}
   .sheet .head{background:#0f2f3f; color:#eaf4f8; padding:14px 20px; font-weight:700; letter-spacing:.02em; font-size:.92rem}
   .sheet .rows{display:grid; grid-template-columns:140px 1fr; gap:0}
@@ -61,14 +65,16 @@
     .sheet .rows{grid-template-columns:1fr}
     .sheet .rows>div:nth-child(odd){border-top:1px solid var(--line); padding-bottom:0}
     .sheet .rows>div:nth-child(even){padding-top:2px}
+    .stage{padding:16px 14px}
   }
   @media print{
-    body{background:#fff; font-size:11.5pt}
+    body{background:#fff; font-size:10.5pt}
     .wrap{max-width:none; padding:0}
-    .card,.note,.ok,.sheet{break-inside:avoid}
-    h2{break-after:avoid}
+    .stage,.card,.note,.ok,.sheet{break-inside:avoid}
+    h2,h3{break-after:avoid}
     a{color:inherit; text-decoration:none}
-    a::after{content:" (" attr(href) ")"; font-size:.72em; color:#666}
+    a::after{content:" (" attr(href) ")"; font-size:.7em; color:#666}
+    .stage{border-color:#bbb}
   }
 </style>
 </head>
@@ -78,18 +84,23 @@
 <header>
   <div class="kicker">Caso concreto · El Salvador</div>
   <h1>Frontier SV 2019: de Santo Tomás a las placas</h1>
-  <p class="sub">La ruta exacta para esta unidad, desde que bajó del contenedor hasta que circula con tarjeta y placas a tu nombre.</p>
-  <div class="meta">Actualizado el 10 de diciembre de 2026 · Fuentes: PNC, SERTRACEN, VMT y DGA · Montos confirmados al agendar.</div>
+  <p class="sub">Ruta por etapas, con checklist en cada una, para esta unidad: desde que bajó del contenedor hasta que circula con tarjeta y placas a nombre de Lorena.</p>
+  <div class="meta">Actualizado el 15 de diciembre de 2026 · Fuentes: PNC, SERTRACEN, VMT y DGA · Montos confirmados al agendar.</div>
 </header>
 
 <div class="card"><div class="toc">
   <a href="#unidad">La unidad y su estado</a>
-  <a href="#titular">0. Primero: ¿a nombre de quién va?</a>
-  <a href="#pasos">1. Los pasos, en orden</a>
-  <a href="#costos">2. Cuánto cuesta</a>
-  <a href="#checklist">3. Documentos: checklist</a>
-  <a href="#riesgos">4. Los tres riesgos de este caso</a>
-  <a href="#links">5. Enlaces y teléfonos</a>
+  <a href="#titular">Etapa 0 · ¿A nombre de quién va?</a>
+  <a href="#e1">Etapa 1 · Recepción de la unidad</a>
+  <a href="#e2">Etapa 2 · Despacho aduanal</a>
+  <a href="#e3">Etapa 3 · Emisión de gases</a>
+  <a href="#e4">Etapa 4 · Experticia DEVA (PNC)</a>
+  <a href="#e5">Etapa 5 · SERTRACEN: matrícula y placas</a>
+  <a href="#e6">Etapa 6 · Si se matriculó a nombre de H&amp;H (traspaso)</a>
+  <a href="#e7">Etapa 7 · Después de las placas</a>
+  <a href="#costos">Cuánto cuesta</a>
+  <a href="#riesgos">Los tres riesgos de este caso</a>
+  <a href="#links">Enlaces y teléfonos</a>
 </div></div>
 
 <h2 id="unidad">La unidad y su estado</h2>
@@ -103,109 +114,189 @@
     <div>Puerto de salida</div><div>Florida (POL)</div>
     <div>Descarga</div><div>Santo Tomás, El Salvador (POD)</div>
     <div>Fechas</div><div>Salió 19-oct-2026 · ETA 22-oct · descarga 01-nov-2026</div>
-    <div>Consignatario</div><div>Inversiones H&amp;H, S.A. de C.V.</div>
+    <div>Importador</div><div>Inversiones H&amp;H, S.A. de C.V.</div>
+    <div>DUCA</div><div><span class="vin">202683413550</span> · correlativo 2551128 · aceptada 29-oct-2026</div>
+    <div>Compradora</div><div>Lorena del Carmen Granados de Serpas</div>
   </div>
 </div>
 
-<p><strong>Lo que confirmé del VIN:</strong> el décimo carácter es <strong>K = 2019</strong>; el dígito verificador (posición 9) pasa la validación de la NHTSA, o sea que el número está bien escrito y no fue alterado. Es <strong>pickup, cabina crew, tracción 4x4</strong>, peso bruto 2,268–2,722 kg (clase 1D) y salió de la planta de Canton, Mississippi.</p>
+<p><strong>Lo que confirma el VIN:</strong> décimo carácter <strong>K = 2019</strong>; dígito verificador válido según la NHTSA; <strong>pickup, crew cab, 4x4</strong>, peso bruto 2,268–2,722 kg (clase 1D), planta Canton, Mississippi. Motor V6 4.0L gasolina.</p>
+<p>Por eso: <strong>liviano</strong> para la PNC ($20 de experticia) y <strong>pickup</strong> para Aduanas (DAI 5% o 0% con CAFTA-DR, e impuesto a la primera matrícula 1%).</p>
 
-<p>Eso la pone en dos categorías que mandan todo lo demás:</p>
-<ul>
-  <li><strong>Vehículo liviano</strong> para la PNC: la experticia cuesta <strong>$20</strong>, no $25.</li>
-  <li><strong>Pickup</strong> para Aduanas: DAI <strong>5%</strong> (0% si trae certificado de origen CAFTA-DR) e impuesto a la primera matrícula <strong>1%</strong>. No es 4% de auto ni 6% de 4x4: la tasa de pickup manda.</li>
-</ul>
+<div class="stage" id="titular">
+  <span class="tag">Etapa 0</span>
+  <h2>¿A nombre de quién va?</h2>
+  <p class="where">La DUCA está a nombre de Inversiones H&amp;H, S.A. de C.V. — no de Lorena, aunque ella pagó el carro.</p>
+  <ul>
+    <li><strong>Matrícula pura a nombre de Lorena:</strong> se hace todo el recorrido de abajo y se agrega la compraventa de H&amp;H hacia ella. Es más directa y más barata.</li>
+    <li><strong>H&amp;H matricula primero y luego traspaso:</strong> se saltan las etapas 2 a 5 y se hace la Etapa 6.</li>
+  </ul>
+  <div class="note"><strong>Definan esto antes de la Etapa 5.</strong> Si el carro entra al sistema a nombre de H&amp;H, después solo se cambia de dueño con traspaso; si va a nombre de Lorena, la factura/compraventa de H&amp;H se presenta al momento de matricular.</div>
+</div>
 
-<div class="note"><strong>Motor:</strong> la ficha de la naviera no lo dice. Por el VIN y la configuración (crew cab 4x4), corresponde al <strong>V6 4.0L gasolina</strong>. Confirmalo en el título y en la placa del motor antes de la experticia: si el número de motor no coincide con el documento, ese es exactamente el trámite que se te traba.</div>
+<div class="stage" id="e1">
+  <span class="tag">Etapa 1</span>
+  <h2>Recepción de la unidad</h2>
+  <p class="where">Al sacarla del recinto aduanal, antes de firmar la entrega.</p>
+  <h3>Checklist</h3>
+  <ul class="check">
+    <li>VIN en parabrisas, puerta del conductor y documentos: debe ser <span class="vin">1N6DD0EV6KN794497</span></li>
+    <li>Número de motor coincida con el documento (V6 4.0L)</li>
+    <li>Título de Florida sin <em>salvage</em>, <em>rebuilt</em>, <em>flood</em> ni <em>total loss</em></li>
+    <li>Odómetro y llaves</li>
+    <li>Daños de transporte fotografiados y reclamados el mismo día</li>
+  </ul>
+</div>
 
-<h2 id="titular"><span class="num">0</span>Primero: ¿a nombre de quién va?</h2>
-<p>El consignatario del embarque es <strong>Inversiones H&amp;H, S.A. de C.V.</strong>, no una persona natural. Eso decide tu ruta y hay que aclararlo antes de gastar en nada:</p>
-<ul>
-  <li><strong>Si la factura y el DUCA van a tu nombre (matrícula pura):</strong> hacés los 6 pasos completos de abajo, con tu DUI o con el NIT de tu empresa.</li>
-  <li><strong>Si ellos ya la nacionalizan y te la venden matriculada:</strong> no tocás aduana. Solo hacés <strong>traspaso</strong> en SERTRACEN ($23.18), con la tarjeta de circulación a nombre de H&amp;H y gases vigentes.</li>
-</ul>
-<p>Preguntá concreto: <em>“¿la declaración de mercancías sale a mi nombre o a nombre de ustedes?”</em>. De la respuesta depende todo lo que sigue.</p>
+<div class="stage" id="e2">
+  <span class="tag">Etapa 2</span>
+  <h2>Despacho aduanal</h2>
+  <p class="where">Lo hace el agente aduanal de H&amp;H. Aduana: Depósito Occidental, Apopa.</p>
+  <h3>Checklist de lo que debe quedar pagado y en mano</h3>
+  <ul class="check">
+    <li>DUCA aceptada (No. <span class="vin">202683413550</span>, correlativo 2551128)</li>
+    <li>Orden de levante (referencia 2026-4-13550) y nota de salida del recinto</li>
+    <li>DAI 5% del CIF (0% si hay certificado de origen CAFTA-DR) y IVA 13%</li>
+    <li>Impuesto a la primera matrícula 1% pagado en Impuestos Internos, con comprobante</li>
+  </ul>
+  <div class="note">El impuesto a la primera matrícula se declara y paga dentro de <strong>5 días hábiles</strong>. Sin ese comprobante Aduanas no libera y SERTRACEN no matricula.</div>
+</div>
 
-<h2 id="pasos"><span class="num">1</span>Los pasos, en orden</h2>
+<div class="stage" id="e3">
+  <span class="tag">Etapa 3</span>
+  <h2>Emisión de gases</h2>
+  <p class="where">Check Point: Km 15 ½ carretera a Comalapa, contiguo a bodegas CAISA · 2508-0268 / WhatsApp 7853-6370. Alternativa: Centrosal, Km 32 Panamericana · 2355-5694.</p>
+  <h3>Checklist para ir</h3>
+  <ul class="check">
+    <li>DUCA original (o póliza) — el carro aún no tiene placa</li>
+    <li>DUI de quien presenta, original y copia</li>
+    <li>Factura o carta de autorización de H&amp;H, si quien va no es el importador</li>
+    <li>Comprobante de la cita (o llamar directo: el formulario del VMT pide placa y no aplica)</li>
+    <li>Efectivo para la prueba (el precio lo fija el centro)</li>
+    <li>Carro rodando, motor caliente, sin check engine, con gasolina</li>
+  </ul>
+  <h3>Qué sale</h3>
+  <p><span class="pill">Certificado de Control de Emisiones</span><span class="pill">Vigencia 12 meses</span> Miden HC, CO y CO2 (es gasolina). Es el papel que habilita la experticia.</p>
+</div>
 
-<ol class="steps">
-  <li><b>Recibí la unidad y revisá el VIN contra el papel</b>
-    Antes de firmar la entrega: VIN en el parabrisas, en la puerta del conductor y en el documento deben ser <span class="vin">1N6DD0EV6KN794497</span>. Revisá también el número de motor, que el título no diga <em>salvage</em>, <em>rebuilt</em> ni <em>flood</em>, el odómetro y las llaves. Un daño no declarado en el contenedor se reclama ese día, no después.</li>
+<div class="stage" id="e4">
+  <span class="tag">Etapa 4</span>
+  <h2>Experticia DEVA (PNC)</h2>
+  <p class="where">Avenida Castro Morán, Lotificación Santa Carlota, Apopa · 2529-2319 / 2529-2337 · <a href="https://maps.app.goo.gl/oN8x9fwWnfYpWeN39">mapa</a></p>
+  <h3>Checklist para ir</h3>
+  <ul class="check">
+    <li>Certificado de gases vigente (sin esto no te reciben la solicitud)</li>
+    <li>Cita generada en sertracen.com.sv → “Solicitud de trámite de experticia web” (PDF con QR, fecha y hora)</li>
+    <li>DUCA original y copia + orden de levante</li>
+    <li>DUI y NIT original y copia</li>
+    <li>Escritura de compraventa de H&amp;H a Lorena, si ya existe</li>
+    <li>Credenciales del representante legal, si el trámite va con la empresa</li>
+    <li>Poder notariado, si va un tercero</li>
+    <li>Carro rodando, motor y chasis limpios, sin reparación de carrocería en curso, sin vidrios quebrados</li>
+    <li>Efectivo: <strong>$20.00</strong> (liviano). Se paga en la <strong>colecturía del DEVA</strong>, el mismo día, solo efectivo</li>
+  </ul>
+  <h3>Qué sale</h3>
+  <p><span class="pill">Resolución de experticia grabada</span><span class="pill">Vigencia 150 días</span> Verificá que aparezca en el sistema (sertracen.com.sv o 2233-5555) antes de pasar a SERTRACEN.</p>
+</div>
 
-  <li><b>Despacho aduanal</b>
-    Lo hace el agente aduanal con la declaración de mercancías (DUCA). Se pagan DAI 5% sobre el CIF, IVA 13% y el impuesto a la primera matrícula 1%. Si hay certificado de origen CAFTA-DR, el DAI baja a 0%.
-    <div class="note" style="margin:12px 0 0">El impuesto a la primera matrícula se declara y paga en Impuestos Internos dentro de <strong>5 días hábiles</strong>. Aduanas no libera el vehículo sin ese comprobante.</div></li>
+<div class="stage" id="e5">
+  <span class="tag">Etapa 5</span>
+  <h2>SERTRACEN: matrícula inicial y placas</h2>
+  <p class="where">Sucursales que atienden vehículos: San Salvador (Blvd. Tutunichapa, Av. Legazpi, Urb. Siglo XXI), Santa Ana y San Miguel. Citas y consultas: 2233-5555 · <a href="https://sertracen.com.sv">sertracen.com.sv</a></p>
+  <p><span class="pill">$70.91 + derecho de matrícula</span><span class="pill">Placas en hasta 20 días</span></p>
 
-  <li><b>Emisión de gases (aquí sí hay que ir temprano)</b>
-    <strong>Dónde:</strong> Check Point, Km 15 ½ carretera a Comalapa, contiguo a bodegas CAISA — te queda de paso entre Santo Tomás y San Salvador. Alternativa: Centrosal, Km 32 Panamericana.
-    <strong>Teléfonos:</strong> 2508-0268 / WhatsApp 7853-6370 (Check Point) · 2355-5694 (Centrosal).
-    <strong>Cómo:</strong> cita en <a href="https://vmt.gob.sv/servicios/citas-para-revisiones-mecanicas-y-emision-de-gases/">vmt.gob.sv</a> o directo con el centro.
-    <strong>Llevá:</strong> DUCA o póliza original; todavía no hay placa.
-    <strong>Qué miden:</strong> HC, CO y CO2, en ralentí y a régimen (es gasolina, no le miden opacidad).
-    <strong>Salida:</strong> Certificado de Control de Emisiones, válido 12 meses. Es el papel que habilita la experticia.</li>
+  <h3>Checklist del expediente</h3>
+  <ul class="check">
+    <li>DUCA original (con orden de levante y nota de salida)</li>
+    <li>Certificado de emisión de gases vigente</li>
+    <li>Experticia DEVA vigente y grabada (menos de 150 días)</li>
+    <li>Comprobante de pago del impuesto especial a la primera matrícula (1% pickup)</li>
+    <li>Factura o escritura de compraventa de H&amp;H a Lorena; si es documento privado, autenticado por notario, con copia de DUI y NIT de las partes</li>
+    <li>DUI vigente de Lorena, original y copia legible</li>
+    <li>NIT de Lorena</li>
+    <li>Copia simple del DUI del importador (la DUCA está a nombre de H&amp;H)</li>
+    <li>Formulario No. 1 completo y firmado (opcional, pero acelera)</li>
+    <li>Si va un tercero: poder notariado</li>
+    <li>Si va la empresa: credenciales vigentes del representante legal</li>
+    <li>Dinero para el trámite y el derecho de matrícula del año (se calcula según el año y valor)</li>
+  </ul>
 
-  <li><b>Experticia en el DEVA (PNC)</b>
-    <strong>Dónde:</strong> Avenida Castro Morán, Lotificación Santa Carlota, Apopa. Tel. 2529-2319.
-    <strong>Cómo:</strong> <a href="https://sertracen.com.sv">sertracen.com.sv</a> → “Consulta de experticia e información de otras instituciones” → “Solicitud de trámite de experticia web”. Correo, token, tipo de trámite (matrícula de importado), datos del vehículo y DUI/NIT. Te devuelve un PDF con QR, fecha y hora.
-    <strong>El día:</strong> llegá con el certificado de gases, DUCA o póliza original y copia, DUI y NIT; el carro rodando y con motor y chasis limpios. Se paga <strong>$20 en efectivo</strong>.
-    <strong>Vigencia:</strong> 150 días.</li>
+  <h3>En ventanilla, en orden</h3>
+  <ol class="steps">
+    <li>Entregás el expediente completo en ventanilla de registro de vehículos.</li>
+    <li>Pagás <strong>$70.91</strong> más el <strong>derecho de matrícula</strong> del año.</li>
+    <li>Si el modelo no tiene antecedentes en el Registro, piden fotos de los cuatro lados (la Frontier sí tiene antecedentes; por si acaso, llevalas).</li>
+    <li>Te dan comprobante de ingreso; las placas y la tarjeta se retiran dentro de <strong>20 días corridos</strong>.</li>
+    <li>Si no las retirás en ese plazo, pedís que las reenvíen a ventanilla y las entregan en 3 días hábiles.</li>
+  </ol>
 
-  <li><b>Verificá que la experticia quedó grabada</b>
-    Consultá en sertracen.com.sv o llamá al 2233-5555. Si no aparece en el sistema, SERTRACEN no te deja meter el trámite y perdés el viaje.</li>
+  <h3>Qué sale</h3>
+  <p><span class="pill">2 placas metálicas</span><span class="pill">Tarjeta de circulación</span><span class="pill">Vigencia de gases 12 meses</span></p>
 
-  <li><b>Matrícula inicial en SERTRACEN</b>
-    Con DUCA, certificado de gases, experticia vigente, DUI y NIT (o credenciales del representante legal si va la empresa) y el comprobante del impuesto a la primera matrícula. Costo: <strong>$70.91 más derechos de matrícula</strong> según el año.
-    Si el modelo no tiene antecedentes en el registro, pueden pedirte fotos de los cuatro lados. Las placas se retiran dentro de <strong>20 días corridos</strong>.</li>
+  <div class="note"><strong>Ojo:</strong> no se inscribe un vehículo que esté en depósito. El trámite de SERTRACEN no incluye gases ni experticia: esos ya quedaron pagados. Si el carro se registra para carga o servicio, la vigencia de gases baja a 6 meses.</div>
+</div>
 
-  <li><b>Cierre</b>
-    Placas puestas, tarjeta en la guantera y gases anotados en el calendario a 12 meses. Si la pickup se va a usar para carga o servicio, la vigencia de gases baja a <strong>6 meses</strong>: anotalo distinto.</li>
-</ol>
+<div class="stage" id="e6">
+  <span class="tag">Etapa 6</span>
+  <h2>Si H&amp;H la matriculó primero: traspaso</h2>
+  <p class="where">Solo si el carro quedó a nombre de Inversiones H&amp;H.</p>
+  <h3>Checklist</h3>
+  <ul class="check">
+    <li>Tarjeta de circulación a nombre de H&amp;H</li>
+    <li>Gases vigentes</li>
+    <li>DUI y NIT de ambas partes</li>
+    <li>Formulario de traspaso firmado por el representante de H&amp;H y por Lorena</li>
+    <li>Credenciales vigentes del representante legal de H&amp;H</li>
+    <li>Pago del traspaso: <strong>$34.59</strong> (tarifa vigente dic-2026; confirmar al 2233-5555)</li>
+  </ul>
+  <div class="ok">Si Lorena ya comparece en la DUCA o tiene la factura a su nombre, este paso no existe: se hace la Etapa 5 directo.</div>
+</div>
 
-<div class="note"><strong>El formulario del VMT no sirve para esta unidad.</strong> El sistema de citas pide número de placa, y este carro todavía no tiene. Si además el desplegable de <em>Fecha</em> sale vacío, es que ese taller no tiene cupos cargados o el script de la página falló. Para importado sin placa se agenda directo con el centro: Check Point 2508-0268 / WhatsApp 7853-6370, o Centrosal 2355-5694. Se les dice “emisión de gases para vehículo importado sin placa, VIN 1N6DD0EV6KN794497, declaración de mercancías a nombre de Inversiones H&amp;H”.</div>
+<div class="stage" id="e7">
+  <span class="tag">Etapa 7</span>
+  <h2>Después de las placas</h2>
+  <h3>Checklist de cierre</h3>
+  <ul class="check">
+    <li>Placas colocadas (delantera y trasera, con sus tornillos)</li>
+    <li>Tarjeta de circulación en la guantera y datos correctos: VIN, motor, nombre, DUI</li>
+    <li>Anotar en el calendario el vencimiento de gases (12 meses) y el de la tarjeta</li>
+    <li>Sacar la DUCA original y los comprobantes del carro: guardarlos en casa</li>
+    <li>Seguro que cubra a Lorena como conductora</li>
+  </ul>
+</div>
 
-<div class="ok"><strong>El orden no se negocia:</strong> gases → experticia → SERTRACEN. La PNC no te recibe la experticia sin el certificado de gases vigente, y SERTRACEN no te recibe la matrícula sin la experticia grabada.</div>
-
-<h2 id="costos"><span class="num">2</span>Cuánto cuesta</h2>
+<h2 id="costos">Cuánto cuesta</h2>
 <table>
-  <thead><tr><th>Concepto</th><th>Monto</th><th>Dónde se paga</th></tr></thead>
+  <thead><tr><th>Concepto</th><th>Monto</th><th>Etapa</th></tr></thead>
   <tbody>
-    <tr><td>DAI pickup</td><td>5% del CIF (0% con CAFTA-DR)</td><td>Aduana / agente</td></tr>
-    <tr><td>IVA</td><td>13% sobre CIF + DAI</td><td>Aduana / agente</td></tr>
-    <tr><td>Impuesto primera matrícula</td><td>1% (pickup)</td><td>Impuestos Internos</td></tr>
-    <tr><td>Emisión de gases</td><td>Lo fija el centro</td><td>Check Point / Centrosal</td></tr>
-    <tr><td>Experticia PNC</td><td>$20.00 (efectivo)</td><td>DEVA, Apopa</td></tr>
-    <tr><td>Matrícula inicial</td><td>$70.91 + derechos</td><td>SERTRACEN</td></tr>
-    <tr><td>Traspaso (solo si la comprás ya matriculada)</td><td>$23.18</td><td>SERTRACEN</td></tr>
+    <tr><td>DAI pickup</td><td>5% del CIF (0% con CAFTA-DR)</td><td>2</td></tr>
+    <tr><td>IVA</td><td>13% sobre CIF + DAI</td><td>2</td></tr>
+    <tr><td>Impuesto primera matrícula</td><td>1% (pickup)</td><td>2</td></tr>
+    <tr><td>Emisión de gases</td><td>Lo fija el centro</td><td>3</td></tr>
+    <tr><td>Experticia PNC</td><td>$20.00 en efectivo, en la colecturía del DEVA</td><td>4</td></tr>
+    <tr><td>Matrícula inicial</td><td>$70.91 + derecho de matrícula</td><td>5</td></tr>
+    <tr><td>Traspaso (solo si aplica)</td><td>$34.59</td><td>6</td></tr>
   </tbody>
 </table>
-<p style="font-size:.9rem;color:var(--muted)">Los impuestos se calculan sobre el valor CIF que declare el agente aduanal: no son un monto fijo. Pedile a él la liquidación exacta antes de pagar.</p>
+<p style="font-size:.9rem;color:var(--muted)">Los impuestos se calculan sobre el valor CIF que declare el agente aduanal: no son monto fijo. Pedile a él la liquidación exacta.</p>
 
-<h2 id="checklist"><span class="num">3</span>Documentos: checklist</h2>
-<ul class="check">
-  <li>Declaración de mercancías (DUCA) original o certificada por Aduanas</li>
-  <li>Certificado de emisión de gases vigente</li>
-  <li>Experticia DEVA grabada (menos de 150 días)</li>
-  <li>DUI vigente original y copia</li>
-  <li>NIT — si va la empresa, con credenciales vigentes del representante legal</li>
-  <li>Comprobante de pago del impuesto a la primera matrícula</li>
-  <li>Factura o compraventa a tu nombre, si la unidad viene de H&amp;H</li>
-  <li>Poder notariado, si el trámite lo hace un tercero</li>
-</ul>
-
-<h2 id="riesgos"><span class="num">4</span>Los tres riesgos de este caso</h2>
+<h2 id="riesgos">Los tres riesgos de este caso</h2>
 <ol>
-  <li><strong>La edad.</strong> El límite para importar livianos es 8 años desde la fabricación, y el año se cuenta desde la fecha real de armado, no desde el <em>model year</em>. Un 2019 entra todavía, pero si el DUCA no fue aceptado antes de cumplir los 8, el problema aparece en el registro. Confirmá que el despacho ya está firme.</li>
-  <li><strong>El título.</strong> Si el documento de Florida dice <em>salvage</em>, <em>rebuilt</em> o <em>flood</em>, la matrícula se complica o se niega. Revisalo antes de pagar el saldo.</li>
-  <li><strong>Las series.</strong> La experticia existe justo para esto: si el motor fue cambiado y no está documentado, o el VIN del chasis no coincide, el trámite se detiene ahí. Por eso se limpia el motor y se lleva el carro rodando.</li>
+  <li><strong>La edad.</strong> El límite para importar livianos es 8 años desde la fabricación real, no desde el <em>model year</em>. Verificá que el despacho ya quedó firme.</li>
+  <li><strong>El título.</strong> Si el documento de Florida dice <em>salvage</em>, <em>rebuilt</em> o <em>flood</em>, la matrícula se complica o se niega.</li>
+  <li><strong>Las series.</strong> Si el motor fue cambiado sin documento o el VIN del chasis no coincide, la experticia se detiene ahí.</li>
 </ol>
 
-<h2 id="links"><span class="num">5</span>Enlaces y teléfonos</h2>
+<h2 id="links">Enlaces y teléfonos</h2>
 <ul>
-  <li>Citas de gases (VMT): <a href="https://vmt.gob.sv/servicios/citas-para-revisiones-mecanicas-y-emision-de-gases/">vmt.gob.sv · citas</a></li>
-  <li>Experticia en línea (SERTRACEN): <a href="https://sertracen.com.sv">sertracen.com.sv</a></li>
+  <li>Mapa del DEVA: <a href="https://maps.app.goo.gl/oN8x9fwWnfYpWeN39">maps.app.goo.gl/oN8x9fwWnfYpWeN39</a></li>
+  <li>Proceso de experticia (PNC): <a href="https://www.pnc.gob.sv/division-de-experticias-a-vehiculos-automotores">pnc.gob.sv · Division de Experticias</a></li>
+  <li>Solicitud de experticia (SERTRACEN): <a href="https://sertracen.com.sv">sertracen.com.sv</a></li>
   <li>Requisitos de experticia: <a href="https://www.sertracen.com.sv/index.php/consultas-en-linea-e-informacion-de-otras-instituciones/requisitos-para-experticias">sertracen.com.sv · requisitos</a></li>
-  <li>DEVA (PNC): <a href="https://www.pnc.gob.sv/division-de-experticias-a-vehiculos-automotores">pnc.gob.sv · Division de Experticias</a></li>
+  <li>Citas de gases y RTV (VMT): <a href="https://vmt.gob.sv/servicios/citas-para-revisiones-mecanicas-y-emision-de-gases/">vmt.gob.sv · citas</a></li>
   <li>Check Point (gases): 2508-0268 · WhatsApp 7853-6370</li>
-  <li>DEVA (experticia): 2529-2319</li>
+  <li>Centrosal (gases): 2355-5694</li>
+  <li>DEVA (experticia): 2529-2319 / 2529-2337</li>
   <li>Call center SERTRACEN: 2233-5555 · Call center VMT: 2133-3600</li>
 </ul>
 
